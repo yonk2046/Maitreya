@@ -2,28 +2,29 @@
   "strategy": "momentum_continuation",
   "date_range": [
     "2026-05-08",
-    "2026-12-08"
+    "2026-12-09"
   ],
-  "trade_count": 145,
+  "trade_count": 146,
   "summary": {
-    "trades": 145,
-    "win_rate": 0.3586,
-    "avg_return": -0.0097,
-    "median_return": -0.0092,
-    "sharpe_per_trade": -0.17,
-    "avg_holding_days": 3.1,
-    "max_drawdown": -0.2359,
+    "trades": 146,
+    "win_rate": 0.3562,
+    "avg_return": -0.0096,
+    "median_return": -0.0089,
+    "sharpe_per_trade": -0.16,
+    "avg_holding_days": 3.08,
+    "max_drawdown": -0.2364,
     "worst_single_trade": -0.2079,
     "exit_reasons": {
       "weakening": 52,
       "offlist": 82,
       "fii_reversal": 3,
-      "trailing_stop": 8
+      "trailing_stop": 8,
+      "end_of_data": 1
     },
     "net": {
-      "win_rate": 0.3172,
+      "win_rate": 0.3151,
       "avg_return": -0.0143,
-      "median_return": -0.0139,
+      "median_return": -0.0136,
       "sharpe_per_trade": -0.25
     },
     "realized": {
@@ -38,17 +39,17 @@
       }
     },
     "unrealized": {
-      "trades": 0,
-      "win_rate": null,
-      "avg_return": null,
-      "median_return": null,
+      "trades": 1,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "median_return": 0.0,
       "net": {
-        "win_rate": null,
-        "avg_return": null,
-        "median_return": null
+        "win_rate": 0.0,
+        "avg_return": -0.0047,
+        "median_return": -0.0047
       }
     },
-    "independent_tickers": 68,
+    "independent_tickers": 69,
     "disclosure": "頂層 avg_return/win_rate/median 含全部交易(含 end_of_data 未實現部位);realized/unrealized 已分離(3.4)——未實現不得混入已實現統計。信賴區間一律以 independent_tickers(獨立標的數)計,非交易筆數。",
     "cost_model": {
       "fee_rate": 0.000855,
@@ -787,12 +788,17 @@
         "date": "2026-12-07",
         "equity": 792216.19,
         "drawdown": -0.2359
+      },
+      {
+        "date": "2026-12-09",
+        "equity": 791745.19,
+        "drawdown": -0.2364
       }
     ],
     "alpha": {
-      "trades_with_benchmark": 145,
-      "trades_total": 145,
-      "avg_excess_return": -0.011,
+      "trades_with_benchmark": 146,
+      "trades_total": 146,
+      "avg_excess_return": -0.0109,
       "period_buy_hold_return": 0.078,
       "note": "avg_excess_return = 策略平均報酬 − 同期(進場↔出場)大盤買入持有報酬(逐筆);period_buy_hold_return = 整段回測期間(date_range)大盤買入持有報酬,供對照——回答「策略總報酬是 alpha 還是 beta」看兩者相對大小。"
     },
@@ -800,9 +806,9 @@
       "note": "進場當日落地體制(obs_market_regime.regime_label_en)分組毛平均報酬;unlabeled = 該進場日快照無 obs_market_*(內部 pulse 僅 7/08 起)。R5:讀落地值,不重算。",
       "groups": {
         "Capital Waiting": {
-          "trades": 42,
-          "win_rate": 0.3571,
-          "avg_return": -0.019
+          "trades": 43,
+          "win_rate": 0.3488,
+          "avg_return": -0.0185
         },
         "Mild Risk-Off": {
           "trades": 2,
@@ -3568,6 +3574,26 @@
         "regime": "Risk-On / Offensive",
         "regime_zh": "強勢進攻",
         "temperature_level": "warm"
+      }
+    },
+    {
+      "ticker": "1229",
+      "name": "聯華",
+      "entry_date": "2026-12-09",
+      "entry_price": 41.25,
+      "exit_date": "2026-12-09",
+      "exit_price": 41.25,
+      "return_pct": 0.0,
+      "exit_reason": "end_of_data",
+      "holding_days": 0,
+      "units": 1.0,
+      "benchmark_return_pct": 0.0,
+      "excess_return_pct": 0.0,
+      "regime": {
+        "breadth": 0.2695,
+        "regime": "Capital Waiting",
+        "regime_zh": "資金觀望",
+        "temperature_level": "hot"
       }
     }
   ],
